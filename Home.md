@@ -18,7 +18,7 @@
 
 ## 模块介绍
 
-* Cryptor--加密解密器
+* [Cryptor](https://github.com/cforth/CryptoApp/wiki/Cryptor)--加密解密器
    * 支持加密字符串、文件、文件夹，可以预览加密或解密后的文件名称。
 
 * TextLook--文本查看器
