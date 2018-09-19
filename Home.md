@@ -24,7 +24,7 @@
 * [TextLook](https://github.com/cforth/CryptoApp/wiki/TextLook)--文本查看器
    * 支持查看和保存，使用CFCrypto加密或者未加密过的文本文件。
 
-* ImgLook--图片查看器
+* [ImgLook](https://github.com/cforth/CryptoApp/wiki/ImgLook)--图片查看器
    * 支持常见图片格式（包括GIF动图）的显示，并且支持读取使用CFCrypto加密过的图片。
 
 * RandomPassword--随机密码生成器
